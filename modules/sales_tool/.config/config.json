@@ -1,0 +1,22 @@
+{
+  "theme": "light",
+  "last_mode": "daily",
+  "output_dir": "",
+  "keywords_path": "",
+  "keywords_cache": {
+    "path_hash": "",
+    "keywords": [],
+    "last_updated": ""
+  },
+  "window_state": {
+    "width": 960,
+    "height": 740,
+    "x": -1,
+    "y": -1
+  },
+  "recent_files": [],
+  "custom_exclude_keywords": [
+    "基金",
+    "收益凭证"
+  ]
+}
