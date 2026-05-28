@@ -99,3 +99,13 @@ WORKBENCH/
 - sales_tool 从 PySide6 迁移至 PyQt5
 - calendar-widget 添加 Workbench 启动按钮
 - 统一依赖管理、统一侧边栏导航
+
+### 2026-05-28 — sales_tool 更新
+
+- **修改表名**: 将 `鑫益明细` 更新为 `鑫益（6个月以内）明细`（兼容 Excel sheet 名称长度限制）。
+- **自动生成汇总表**: 在每个明细表写入后立即创建对应的空白汇总表（命名为 `xx汇总`），便于快速查看和后续填充。
+- **汇总表视觉区分**: 汇总表的 sheet 标签已设置为 **黄色**（#FFFF00），便于在标签页中快速识别。
+- **字体设置**: 已实现对已写入单元格的安全性楷体设置（仅修改已有单元格，避免创建空单元格或触发表对象）。
+- **稳定性修复**: 修复了生成 Excel 时可能触发的 table XML 损坏问题（跳过为空的表格、使用 ASCII 唯一表名并避免重复创建 table）。
+
+注意：如果需要变更汇总表颜色或字体策略，可编辑 [modules/sales_tool/engine/strategies/weekly_strategy.py](modules/sales_tool/engine/strategies/weekly_strategy.py) 中对应实现。
